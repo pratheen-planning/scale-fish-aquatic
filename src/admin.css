@@ -1,0 +1,41 @@
+/* Admin / studio pages */
+.ad-center{min-height:100svh;display:grid;place-items:center;padding:24px;background:var(--pond)}
+.ad-card{width:min(440px,100%);background:var(--deep);border:1px solid var(--line);padding:clamp(24px,4vw,44px);display:grid;gap:16px}
+.ad-card h1{font-size:clamp(2rem,5vw,3rem)}.ad-card p{margin:0;color:rgba(229,232,220,.75)}
+.ad-logo{width:64px;margin-bottom:4px}
+.ad-back{color:rgba(229,232,220,.7);font-size:.9rem;justify-self:start;border-bottom:1px solid var(--line)}
+.ad-card label,.ad-form label,.ad-upload label{display:grid;gap:6px;font-weight:700;font-size:.88rem}
+.admin-field,.ad-card input,.ad-form input,.ad-form select,.ad-form textarea,.ad-upload select,.ad-list-head select,.ad-media-card input,.ad-media-card select,.ad-inline select{background:var(--pond);color:var(--bone);border:1px solid var(--line);padding:12px 14px;font:inherit;font-weight:400;border-radius:0;width:100%}
+.ad-card input:focus,.ad-form input:focus,.ad-form select:focus,.ad-form textarea:focus,.ad-upload select:focus,select:focus{outline:2px solid var(--leaf);outline-offset:1px}
+.ad-form input[type=file]{padding:10px}
+.ad-msg{padding:14px 18px;margin-bottom:18px;font-weight:700;border-left:4px solid}.ad-msg.ok{background:rgba(134,167,107,.16);border-color:var(--leaf)}.ad-msg.bad{background:rgba(214,92,76,.14);border-color:#d65c4c;color:#ffd9d3}
+.ad-wrap{min-height:100svh;display:grid;grid-template-columns:250px 1fr;background:var(--pond);color:var(--bone)}
+.ad-side{background:var(--deep);border-right:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;gap:22px;position:sticky;top:0;height:100svh}
+.ad-brand{display:flex;align-items:center;gap:12px;font:400 1.2rem/1 var(--serif);text-transform:uppercase}.ad-brand img{width:42px}.ad-brand small{display:block;font:500 .62rem/1 'DM Sans';letter-spacing:.3em;color:var(--leaf);margin-top:5px}
+.ad-side nav{display:grid;gap:6px;flex:1;align-content:start}
+.ad-side button{display:flex;align-items:center;gap:12px;background:none;border:1px solid transparent;color:rgba(229,232,220,.85);padding:13px 14px;font:inherit;font-weight:700;text-align:left}
+.ad-side nav button:hover{border-color:var(--line)}.ad-side nav button.on{background:var(--leaf);color:var(--ink-green)}
+.ad-out{border-top:1px solid var(--line)!important;margin-top:auto}
+.ad-main{padding:clamp(20px,4vw,48px);max-width:1100px;width:100%}
+.ad-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;flex-wrap:wrap}.ad-top h1{font-size:clamp(2rem,4vw,3.2rem)}.ad-top a{display:inline-flex;gap:8px;align-items:center;color:var(--leaf);font-weight:700}
+.ad-help{background:var(--deep);border:1px solid var(--line);padding:14px 18px;margin-bottom:22px;color:rgba(229,232,220,.8);line-height:1.55}
+.ad-form{background:var(--deep);border:1px solid var(--line);padding:clamp(18px,3vw,30px);margin:18px 0 28px;display:grid;gap:18px}
+.ad-form-head{display:flex;justify-content:space-between;align-items:center}.ad-form-head h2{font-size:1.8rem}
+.ad-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.ad-grid .wide{grid-column:1/-1}
+.ad-check{display:flex!important;align-items:center;gap:10px}.ad-check input{width:auto}
+.ad-preview{width:160px;aspect-ratio:1;object-fit:cover;border:1px solid var(--line)}
+.ad-list-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:30px 0 14px;flex-wrap:wrap}.ad-list-head h2{font-size:1.6rem}.ad-list-head select{width:auto;min-width:200px}
+.ad-empty{border:1px dashed var(--line);padding:26px;text-align:center;color:rgba(229,232,220,.7)}
+.ad-rows{display:grid;gap:10px}
+.ad-row{display:grid;grid-template-columns:64px 1fr auto auto auto auto;gap:14px;align-items:center;background:var(--deep);border:1px solid var(--line);padding:10px 14px}.ad-row.is-hidden,.ad-media-card.is-hidden{opacity:.55}
+.ad-row img,.ad-noimg{width:64px;height:64px;object-fit:cover;background:var(--pond);display:grid;place-items:center;color:var(--leaf)}
+.ad-row-main{display:grid;min-width:0}.ad-row-main strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ad-row-main span{font-size:.85rem;color:rgba(229,232,220,.65)}
+.ad-inline{display:grid;gap:4px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(229,232,220,.6);min-width:150px}.ad-inline select{padding:9px 10px;text-transform:none;letter-spacing:0;font-size:.95rem}
+.ad-icon{width:42px;height:42px;display:grid;place-items:center;background:none;border:1px solid var(--line);color:var(--bone);padding:0}.ad-icon:hover{border-color:var(--leaf);color:var(--leaf)}.ad-icon.danger:hover{border-color:#d65c4c;color:#ff9f93}
+.ad-upload{display:grid;grid-template-columns:260px 1fr;gap:16px;align-items:end}
+.ad-drop{position:relative;border:2px dashed var(--line);padding:26px;text-align:center;justify-items:center;cursor:pointer;transition:border-color .2s}.ad-drop:hover{border-color:var(--leaf)}.ad-drop svg{color:var(--leaf)}.ad-drop span{font-weight:400;color:rgba(229,232,220,.6)}.ad-drop input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;padding:0}
+.ad-media{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.ad-media-card{background:var(--deep);border:1px solid var(--line);padding:10px;display:grid;gap:8px}.ad-media-card img,.ad-media-card video{width:100%;aspect-ratio:4/3;object-fit:cover;background:#000}
+.ad-media-card input,.ad-media-card select{padding:9px 10px;font-size:.9rem}.ad-media-actions{display:flex;gap:8px;justify-content:flex-end}
+@media(max-width:900px){.ad-wrap{grid-template-columns:1fr}.ad-side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px}.ad-side nav{display:flex;flex-wrap:wrap;flex:1}.ad-out{border-top:0!important;margin:0}.ad-brand span{display:none}
+ .ad-row{grid-template-columns:56px 1fr auto auto;grid-template-areas:"img main main main" "stat stat vis edit";}.ad-row>img,.ad-row>.ad-noimg{grid-area:img}.ad-row-main{grid-area:main}.ad-inline{grid-area:stat}.ad-upload{grid-template-columns:1fr}.ad-grid{grid-template-columns:1fr}}
