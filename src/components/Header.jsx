@@ -16,9 +16,11 @@ const menu = [
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [top, setTop] = useState(true);
+  const [sub, setSub] = useState(null);
   const { pathname } = useLocation();
   useEffect(() => { const f = () => setTop(scrollY < 40); f(); addEventListener('scroll', f, { passive: true }); return () => removeEventListener('scroll', f); }, []);
   useEffect(() => { setOpen(false); }, [pathname]);
+  useEffect(() => { if (!open) setSub(null); }, [open]);
   useEffect(() => {
     document.body.classList.toggle('is-locked', open);
     const key = e => { if (e.key === 'Escape') setOpen(false); };
@@ -34,9 +36,15 @@ export default function Header() {
     <div id="site-menu" className={'mm' + (open ? ' open' : '')}>
       <div className="mm-left">
         <nav className="mm-nav" aria-label="Main">
-          {menu.map((m, i) => <div className="mm-item" key={m.to} style={{ '--i': i }}>
-            <Link to={m.to} className="mm-link"><span className="mm-arrow"><ArrowRight/></span><span className="mm-text">{m.label}</span></Link>
-            {m.sub && <div className="mm-sub">{m.sub.map(([l, p]) => <Link key={p} to={p}>{l}</Link>)}</div>}
+          {menu.map((m, i) => <div className={'mm-item' + (sub === m.to ? ' is-open' : '')} key={m.to} style={{ '--i': i }}>
+            {m.sub
+              ? <button type="button" className="mm-link" aria-expanded={sub === m.to} aria-controls={'sub-' + i} onClick={() => setSub(sub === m.to ? null : m.to)}>
+                  <span className="mm-arrow"><ArrowRight/></span><span className="mm-text">{m.label}</span><span className="mm-plus" aria-hidden="true"/>
+                </button>
+              : <Link to={m.to} className="mm-link"><span className="mm-arrow"><ArrowRight/></span><span className="mm-text">{m.label}</span></Link>}
+            {m.sub && <div className="mm-subs" id={'sub-' + i}><div>
+              {[['All ' + m.label.toLowerCase(), m.to], ...m.sub].map(([l, p]) => <Link key={p} to={p}>{l}</Link>)}
+            </div></div>}
           </div>)}
         </nav>
         <div className="mm-social">

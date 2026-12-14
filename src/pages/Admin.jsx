@@ -43,7 +43,7 @@ function Login() {
     const { error } = await supabase.auth.signInWithPassword({ email, password });
     if (error) setError(error.message); setBusy(false);
   }
-  return <div className="ad-center"><form className="ad-card" onSubmit={submit}>
+  return <div className="studio-login-shell"><form className="ad-card" onSubmit={submit}>
     <img className="ad-logo" src="/brand/emblem.png" alt=""/>
     <h1>Studio login</h1>
     <p>Sign in to update the website.</p>
@@ -234,13 +234,13 @@ export default function Admin() {
   }, []);
   useEffect(() => { if (msg?.type === 'ok') { const t = setTimeout(() => setMsg(null), 4000); return () => clearTimeout(t); } }, [msg]);
 
-  if (!hasSupabase) return <div className="ad-center"><div className="ad-card">
+  if (!hasSupabase) return <div className="studio-login-shell"><div className="ad-card">
     <img className="ad-logo" src="/brand/emblem.png" alt=""/>
     <h1>Admin is not connected yet</h1>
     <p>The website works, but the admin page needs the database connection. Follow <b>SETUP-ADMIN-GUIDE.md</b> in the project folder (about 10 minutes), then restart the site.</p>
     <Link className="button button-dark" to="/">Back to website</Link>
   </div></div>;
-  if (session === undefined) return <div className="ad-center"><p>Loading…</p></div>;
+  if (session === undefined) return <div className="studio-login-shell"><p>Loading…</p></div>;
   if (!session) return <Login/>;
 
   const tabs = [['shop', 'Shop items', Package], ['gallery', 'Photos & videos', ImagePlus], ['notice', 'Stock message', Megaphone]];

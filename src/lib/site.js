@@ -13,7 +13,7 @@ export const SITE = {
   phoneTel: '+919072395865',
   whatsapp: (real(env.VITE_WHATSAPP_NUMBER) || '919072395865').replace(/\D/g, ''),
 
-  // >>> CHECK THIS: replace with your real Instagram username if it is different <<<
+  // Confirmed: https://www.instagram.com/scale_fish_aquatic
   instagramHandle: 'scale_fish_aquatic',
 
   // Location

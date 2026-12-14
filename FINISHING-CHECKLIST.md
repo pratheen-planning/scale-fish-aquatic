@@ -1,7 +1,7 @@
 # Finishing checklist (before the site goes live)
 
 ## Needs YOU (information only you have)
-- [ ] **Instagram username.** Open `src/lib/site.js`, find `CHECK THIS`, put the real username. (Now set to `scale_fish_aquatic`, which is a guess.)
+- [x] **Instagram.** Confirmed: instagram.com/scale_fish_aquatic (set in `src/lib/site.js`).
 - [ ] **Phone / WhatsApp.** Currently `+91 90723 95865` (tap-to-call and WhatsApp). Change in `src/lib/site.js` if needed.
 - [ ] **Shop address.** Currently "Mavelikara, Kerala 690101". If you want a precise map pin, add the street address in `src/lib/site.js`, or send the Google Maps share link.
 - [ ] **Delivery details.** The site says "delivery and service across all of Kerala". Decide and be ready to answer: delivery charges, courier, how live plants are packed, minimum order, delivery time.

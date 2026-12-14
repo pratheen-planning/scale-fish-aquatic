@@ -1,5 +1,5 @@
 /* Admin / studio pages */
-.ad-center{min-height:100svh;display:grid;place-items:center;padding:24px;background:var(--pond)}
+.studio-login-shell{min-height:100svh;display:grid;place-items:center;padding:24px;background:var(--pond)}
 .ad-card{width:min(440px,100%);background:var(--deep);border:1px solid var(--line);padding:clamp(24px,4vw,44px);display:grid;gap:16px}
 .ad-card h1{font-size:clamp(2rem,5vw,3rem)}.ad-card p{margin:0;color:rgba(229,232,220,.75)}
 .ad-logo{width:64px;margin-bottom:4px}
